@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "森林生态保护修复招投标商机雷达"
+display_name_en: "Forest Ecological Protection and Restoration Tender Radar"
+short_description: "森林生态保护修复招中标快查，核验生态问题、修复目标、作业措施、验收和金额口径"
+description: "查询森林生态保护修复、森林生态修复、林业生态保护修复、森林生态系统修复及明确相关的调查规划、保护管护、植被与生境修复、林分结构调整、监理监测和验收审计等招中标线索。默认全国近30天第1页，按需核验修复对象、林班小班与面积、生态问题与修复目标、作业设计、封育补植抚育、生境与水土保持措施、苗木物资、工期验收、资质人员和金额口径；区分调查规划、保护管护、植被恢复、生境修复、配套采购、监理监测和验收服务，不把普通造林绿化、商业采伐、未明确森林对象的湿地草原矿山或河湖治理、单纯物资采购、森林防火或病虫害项目默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机或生态修复成效结论。"
+default_prompt: "使用 $forest-ecological-protection-restoration-radar 查询森林生态保护修复招投标商机，默认全国近30天第1页，并按需核验生态问题、修复目标、作业措施、验收和金额口径。"
+examples_zh:
+- "查询四川近30天森林生态保护修复招投标商机，先展示第1页，并按调查规划、保护管护、植被恢复、生境修复、监理监测和验收服务分类。"
+- "核验我提供的森林生态修复公告，整理修复对象、林班小班、面积与生态问题、修复目标、作业设计、封育补植抚育、生境措施、工期验收、资质人员和价格口径。"
+- "分析森林生态保护修复招中标情况，未指定时间时默认近6个月，区分调查规划、保护管护、植被恢复、生境修复、配套采购、监理监测和验收审计，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find forest ecological protection and restoration tender opportunities in Sichuan from the past 30 days, starting with page one and grouping survey or planning, protection management, vegetation recovery, habitat restoration, supervision or monitoring, and acceptance services."
+- "Check my forest ecological restoration notice for stated targets, compartments and area, ecological issues, restoration objectives, operation design, enclosure, enrichment planting or tending, habitat measures, schedule and acceptance, personnel qualifications, and price basis."
+- "Analyze forest ecological protection and restoration tenders and awards, defaulting to the past six calendar months when unspecified, separating survey or planning, protection management, vegetation recovery, habitat restoration, supporting procurement, supervision or monitoring, and acceptance or audit while disclosing coverage and amount-comparability limits."
+interface:
+  display_name: "森林生态保护修复招投标商机雷达"
+  short_description: "森林生态保护修复招中标快查，核验生态问题、修复目标、作业措施、验收和金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $forest-ecological-protection-restoration-radar 查询森林生态保护修复招投标商机，默认全国近30天第1页，并按需核验生态问题、修复目标、作业措施、验收和金额口径。"
